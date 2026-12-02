@@ -1,8 +1,7 @@
 # Operations
 
 How to run, configure, stop and watch the three processes, and what they do when something goes
-wrong. The setup commands are in the [README's Development setup](../README.md#development-setup);
-the guarantees behind this page
+wrong. The setup commands are in [development](development.md); the guarantees behind this page
 are in [delivery-guarantees.md](delivery-guarantees.md), the known gaps in
 [limitations.md](limitations.md). This is a local, single-machine setup: there is no deployment
 or monitoring tooling.

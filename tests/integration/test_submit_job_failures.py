@@ -139,7 +139,7 @@ async def test_command_timeout_also_bounds_commit(
             await connection.execute(text("DROP FUNCTION test_sleep_at_commit()"))
 
     # Whether the job was saved is not asserted: that is exactly what the client cannot know
-    # (README, known limitations).
+    # (docs/limitations.md).
     assert_error(response, caplog, 503, "service_unavailable")
     assert "database unavailable: builtins.TimeoutError" in caplog.text
 

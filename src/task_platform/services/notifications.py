@@ -1,4 +1,4 @@
-"""The `notification.send` handler and its fake provider (P3, see the README)."""
+"""The `notification.send` handler and its fake provider (P3, see docs/scope.md)."""
 
 import uuid
 from typing import Any
