@@ -169,6 +169,10 @@ uncommitted insert of its key, then finds that job, or saves its own if the firs
   narrower window, or at-most-once. Each such handler needs its own decision.
 - Phase 8's recovery can retry a crashed attempt's job without a second notification.
 
+**Update 2026-12-02:** the README was shortened. The contract it had to publish is now in
+[docs/api.md](../api.md), linked from the README, and the known limitations named above are in
+[docs/limitations.md](../limitations.md).
+
 ## Alternatives considered
 
 - **A separate `idempotency_keys` table** (key, fingerprint, job ID, expiry). It pays off once

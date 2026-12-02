@@ -1,8 +1,8 @@
 # Known limitations
 
 What this project does not do, or does only partly, grouped by theme. Many are deliberate for an
-MVP that runs on one machine. The README lists the most important ones; the guarantees they
-qualify are in [delivery-guarantees.md](delivery-guarantees.md).
+MVP that runs on one machine. The guarantees they qualify are in
+[delivery-guarantees.md](delivery-guarantees.md).
 
 ## Security and data exposure
 

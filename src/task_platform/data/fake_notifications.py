@@ -1,4 +1,4 @@
-"""Queries on the fake_notifications table: what the fake provider "sent" (see the README)."""
+"""Queries on the fake_notifications table: what the fake provider "sent" (see docs/scope.md)."""
 
 import uuid
 
