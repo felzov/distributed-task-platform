@@ -1,5 +1,5 @@
 [project]
-name = "distributed-task-platform"
+name = "distributed-task-processing-platform"
 version = "0.1.0"
 description = "Background-job system with explicit failure behaviour: FastAPI, PostgreSQL, RabbitMQ and async workers."
 readme = "README.md"

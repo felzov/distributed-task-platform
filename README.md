@@ -1,6 +1,6 @@
-# distributed-task-platform
+# distributed-task-processing-platform
 
-<a href="https://github.com/felzov/distributed-task-platform/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/felzov/distributed-task-platform/actions/workflows/ci.yml/badge.svg?branch=main"></a>
+<a href="https://github.com/felzov/distributed-task-processing-platform/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/felzov/distributed-task-processing-platform/actions/workflows/ci.yml/badge.svg?branch=main"></a>
 
 A background-job system built to make failure behaviour explicit: an HTTP API saves jobs in
 PostgreSQL, a dispatcher publishes them to RabbitMQ, and separate workers run them with bounded

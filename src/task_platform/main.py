@@ -23,7 +23,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         yield
         await engine.dispose()
 
-    app = FastAPI(title="distributed-task-platform", lifespan=lifespan)
+    app = FastAPI(title="distributed-task-processing-platform", lifespan=lifespan)
     app.state.settings = settings
     app.state.engine = engine
     # expire_on_commit=False: reading an attribute after COMMIT must not trigger hidden I/O.
